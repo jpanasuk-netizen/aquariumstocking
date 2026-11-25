@@ -17,6 +17,20 @@
 - [Battery Bank Sizer](https://battery-bank-sizer.com/): off-grid battery bank sizing
 - [SolarSizer](https://solar-sizer.com/): off-grid solar system sizing
 
+## Data
+- [Aquarium Heater & Filter Size Chart (Maker Specs)](https://aquarium-stocking.com/aquarium-heater-filter-size-chart.html): Heater watts and filter flow copied from Aqueon, EHEIM, and Fluval charts. Each maker stays on its own row. Accessed October 6, 2026.
+- [Aquarium Heater & Filter Size Chart (Maker Specs) CSV](https://aquarium-stocking.com/aquarium-heater-filter-size-chart.csv): the same rows as Aquarium Heater & Filter Size Chart (Maker Specs), as CSV
+- [Freshwater fish adult size and minimum tank data (18 species)](https://aquarium-stocking.com/freshwater-fish-size-and-tank-data.html): 18 sourced rows: freshwater fish adult size and minimum tank footprint, each linked to the published source, with a CSV download and citation.
+- [Freshwater fish adult size and minimum tank data (18 species) CSV](https://aquarium-stocking.com/freshwater-fish-size-and-tank-data.csv): the same rows as Freshwater fish adult size and minimum tank data (18 species), as CSV
+
+## More guides
+- [Embed the Aquarium Stocking Calculator on Your Site](https://aquarium-stocking.com/embed-calculator.html): Free iframe for the Aquarium Stocking calculator. Same math as the homepage. Keep the credit link under the frame.
+- [What Size Heater for a 20 Gallon Tank? 50 or 100 Watts (Aqueon)](https://aquarium-stocking.com/what-size-heater-for-a-20-gallon-tank.html): Aqueon lists 50 watts for 5–20 gallons and 100 watts for 15–40 gallons. Enter your room and target temperatures to see which a 20 gallon tank needs.
+- [How Many Fish in a 75 Gallon Tank? Footprint Check by Species](https://aquarium-stocking.com/how-many-fish-in-a-75-gallon-tank.html): Aqueon's standard 75 gallon tank is 48½ x 18½ in. Angelfish, mollies, zebra danios and neon tetras fit Seriously Fish's minimum footprints; an oscar does not.
+- [What Size Tank for a Jack Dempsey? 48 x 18 In. Base (75 Gallon Fits)](https://aquarium-stocking.com/what-size-tank-for-jack-dempsey.html): Seriously Fish lists the Jack Dempsey at up to 8 in. and a 48 x 18 in. minimum base for one adult pair. Aqueon's 75 gallon, at 48½ x 18½ in., meets it.
+- [What Size Tank for Upside Down Catfish? 30 x 12 x 12 In.](https://aquarium-stocking.com/what-size-tank-for-upside-down-catfish.html): Seriously Fish lists the upside-down catfish (Synodontis nigriventris) at about 3.9 in. (100 mm) and gives a 30 x 12 x 12 in. (70 litre) tank for a group.
+- [What Size Tank Do Yoyo Loaches Need? 48 x 18 in. Base](https://aquarium-stocking.com/what-size-tank-for-yoyo-loaches.html): What size tank do yoyo loaches need? Seriously Fish gives a 48 x 18 in. minimum base, about 64 US gallons, for groups of at least 5 or 6.
+
 ## Use policy
 Cite freely with link attribution. Guidance from standard hobbyist practice; do not present as veterinary advice.
 
